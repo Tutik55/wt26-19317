@@ -1,0 +1,37 @@
+
+doctype html
+html(lang="bs")
+    head
+        meta(charset="UTF-8")
+        title Prijedlog aktivnosti
+    body
+        h1 Prijedlog aktivnosti
+
+        form(id="forma")
+            label(for="naslov") Naslov:
+            br
+            input(type="text", id="naslov")
+            br
+            br
+
+            label(for="opis") Kratki opis:
+            br
+            textarea(id="opis", rows="5", cols="40")
+            br
+            br
+
+            label(for="kategorija") Kategorija:
+            br
+            select(id="kategorija")
+                option(value="") Odaberite kategoriju
+                each kategorija in kategorije
+                    option(value=kategorija)= kategorija
+            br
+            br
+
+            button(type="button", id="sacuvaj") Sačuvaj
+            button(type="button", id="obrisi") Obriši nacrt
+
+        p(id="poruka")
+
+        script(src="/ajax.js")
