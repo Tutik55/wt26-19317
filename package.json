@@ -1,0 +1,25 @@
+{
+  "name": "wt26-19317",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tutik55/wt26-19317.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Tutik55/wt26-19317/issues"
+  },
+  "homepage": "https://github.com/Tutik55/wt26-19317#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql": "^2.18.1"
+  }
+}

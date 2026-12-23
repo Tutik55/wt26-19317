@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <title>Javni pregled prijava</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 500px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: lightgray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Javni pregled prijava</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Naziv</th>
+            </tr>
+        </thead>
+
+        <tbody id="prijave"></tbody>
+    </table>
+
+    <script>
+
+        fetch('/prijave')
+            .then(res => res.json())
+            .then(data => {
+
+                let tabela = document.getElementById('prijave');
+
+                data.forEach(prijava => {
+
+                    let red = tabela.insertRow();
+
+                    red.insertCell().textContent = prijava.id;
+                    red.insertCell().textContent = prijava.naziv;
+
+                });
+            });
+
+    </script>
+
+</body>
+</html>
+
